@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>PhishGuard</title>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">&#127907;</div>
+    <div class="header-text">
+      <div class="title">PhishGuard</div>
+      <div class="subtitle">LINK THREAT ANALYZER</div>
+    </div>
+    <label class="toggle-switch">
+      <input type="checkbox" id="enableToggle" checked>
+      <span class="toggle-slider"></span>
+    </label>
+  </div>
+
+  <div id="stats" class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-num" id="statTotal">0</div>
+      <div class="stat-label">Links</div>
+    </div>
+    <div class="stat-card stat-critical">
+      <div class="stat-num" id="statCritical">0</div>
+      <div class="stat-label">Critical</div>
+    </div>
+    <div class="stat-card stat-high">
+      <div class="stat-num" id="statHigh">0</div>
+      <div class="stat-label">High</div>
+    </div>
+    <div class="stat-card stat-medium">
+      <div class="stat-num" id="statMedium">0</div>
+      <div class="stat-label">Medium</div>
+    </div>
+  </div>
+
+  <div class="section-label" id="linksLabel">RISKY LINKS ON THIS PAGE</div>
+  <div id="linksList" class="links-list">
+    <div class="empty-state">Hover over links on the page to scan them.</div>
+  </div>
+
+  <div class="footer">
+    PhishGuard v1.0 &mdash; Hover over any link to see its risk score
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
